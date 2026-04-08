@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<!-- LEFT -->
+<div class="main">
+
+<h2>Music Slider</h2>
+
+<div class="slider" id="slider">
+    <div class="slide active" onclick="playSong(0)">
+        <img src="https://img.youtube.com/vi/IJq0yyWug1k/maxresdefault.jpg">
+        <div class="text">Tum Hi Ho</div>
+    </div>
+    <div class="slide" onclick="playSong(1)">
+        <img src="https://img.youtube.com/vi/gvyUuxdRdR4/maxresdefault.jpg">
+        <div class="text">Raataan Lambiyan</div>
+    </div>
+    <div class="slide" onclick="playSong(2)">
+        <img src="https://img.youtube.com/vi/BddP6PYo2gs/maxresdefault.jpg">
+        <div class="text">Kesariya</div>
+    </div>
+    <div class="slide" onclick="playSong(3)">
+        <img src="https://i.ytimg.com/vi/R1phzae3jx4/maxresdefault.jpg">
+        <div class="text">Teri Baaton Mein</div>
+    </div>
+   
+ <div class="slide" onclick="playSong(4)">
+        <img src="https://i.ytimg.com/vi/XqGAG5fWjsI/maxresdefault.jpg">
+        <div class="text">Akhiyaan Gulaab</div>
+    </div>
+    
+<div class="slide" onclick="playSong(5)">
+        <img src="https://i.ytimg.com/vi/vnQrY35sDLs/maxresdefault.jpg">
+        <div class="text">Hau Main</div>
+    </div>
+
+
+<div class="slide" onclick="playSong(6)">
+        <img src="https://i.ytimg.com/vi/HG-BtxJMtS8/maxresdefault.jpg">
+        <div class="text">Pardesiya</div>
+    </div>
+
+    <div class="slide" onclick="playSong(7)">
+        <img src="https://i.ytimg.com/vi/Mz33cm7A-Kc/maxresdefault.jpg">
+        <div class="text">Apna Bana Le</div>
+    </div>
+
+    <div class="slide" onclick="playSong(8)">
+        <img src="https://thelyricsgenie.com/wp-content/uploads/2025/07/Dhun-Song-Lyrics-Saiyaara-Lyrics.webp">
+        <div class="text">Dhun</div>
+    </div>
+
+ <div class="slide" onclick="playSong(9)">
+        <img src="https://www.lyricsbogie.com/wp-content/uploads/2025/06/Saiyaara-Title-Track.jpg">
+        <div class="text">Saiyaara</div>
+    </div>
+
+
+     <div class="slide" onclick="playSong(10)">
+        <img src="https://i.ytimg.com/vi/e9XoGak3nJI/maxresdefault.jpg">
+        <div class="text">Bom Diggy Diggy</div>
+    </div>
+
+
+</div>
+
+</div>
+
+<!-- RIGHT PLAYLIST -->
+<div class="right">
+    <h3>Playlist</h3>
+
+    <div class="playlist-slider">
+        <div class="playlist-track" id="recommendList"></div>
+    </div>
+</div>
+
+</div>
+
+<!-- PLAYER -->
+<div class="player">
+
+<img id="cover">
+
+<div>
+    <h4 id="title"></h4>
+    <p id="artist"></p>
+</div>
+
+<div class="equalizer">
+<span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<button id="playBtn">▶</button>
+
+<input type="range" id="volume" min="0" max="100">
+
+</div>
+
+<div class="progress-container">
+    <span id="currentTime">0:00</span>
+
+    <input type="range" id="progress" min="0" value="0">
+
+    <span id="duration">0:00</span>
+</div>
+
+<script src="frist.js"></script>
+</body>
+</html>
